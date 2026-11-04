@@ -1,5 +1,65 @@
 const onlineApps = [
   {
+    name: 'Mot à mot',
+    short: 'MM',
+    repo: 'mot-a-mot',
+    category: 'Culture',
+    accent: '#b26f42',
+    url: 'https://feuille2cedric.github.io/mot-a-mot/',
+    github: 'https://github.com/Feuille2Cedric/mot-a-mot',
+    description: 'Découvre un mot, une expression et une donnée chaque jour, puis révise avec le jeu de définitions.'
+  },
+  {
+    name: 'Tsugi',
+    short: 'TS',
+    repo: 'manga-tracker',
+    category: 'Lecture',
+    accent: '#d65f4d',
+    url: 'https://feuille2cedric.github.io/manga-tracker/',
+    github: 'https://github.com/Feuille2Cedric/manga-tracker',
+    description: 'Carnet de mangas et d’animés avec progression, catalogue, adaptations et trophées.'
+  },
+  {
+    name: 'Curio',
+    short: 'CU',
+    repo: 'culture-generale',
+    category: 'Culture',
+    accent: '#244c3b',
+    url: 'https://feuille2cedric.github.io/culture-generale/',
+    github: 'https://github.com/Feuille2Cedric/culture-generale',
+    description: 'Bibliothèque personnelle de culture générale pour organiser textes, images, liens et découvertes.'
+  },
+  {
+    name: 'Cinéclub',
+    short: 'CC',
+    repo: 'cineclub',
+    category: 'Cinéma',
+    accent: '#8f3e46',
+    url: 'https://feuille2cedric.github.io/cineclub/',
+    github: 'https://github.com/Feuille2Cedric/cineclub',
+    description: 'Propose des films, organise un tirage hebdomadaire et conserve les notes et avis du cinéclub.'
+  },
+  {
+    name: 'Travelling',
+    short: 'TV',
+    repo: 'cine-lyon',
+    category: 'Cinéma',
+    accent: '#2f6f8f',
+    url: 'https://feuille2cedric.github.io/cine-lyon/',
+    github: 'https://github.com/Feuille2Cedric/cine-lyon',
+    description: 'Agenda hebdomadaire des séances des cinémas lyonnais avec filtres, détails et export calendrier.'
+  },
+  {
+    name: 'Antifitna',
+    short: 'AF',
+    repo: 'antifitna',
+    category: 'Jeu',
+    accent: '#db3767',
+    url: 'https://feuille2cedric.github.io/antifitna/',
+    github: 'https://github.com/Feuille2Cedric/antifitna',
+    description: 'Tableau de bord de rivalité pour suivre les parties entre amis, les scores et le classement.'
+  },
+  {
     name: 'Absolut Director',
     short: 'AD',
     repo: 'absolutDirector',

@@ -28,6 +28,7 @@ jobs:
           test -f app.js
           test -f style.css
           test -f favicon.png
+          node --check app.js
           ! grep -R "\.\./" index.html app.js style.css
       - name: Prepare static site
         run: |

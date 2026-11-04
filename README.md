@@ -44,6 +44,12 @@ Les apps suivantes sont présentes dans le dashboard par défaut :
 
 | App | Catégorie | Lien |
 | --- | --- | --- |
+| Mot à mot | Culture | https://feuille2cedric.github.io/mot-a-mot/ |
+| Tsugi | Lecture | https://feuille2cedric.github.io/manga-tracker/ |
+| Curio | Culture | https://feuille2cedric.github.io/culture-generale/ |
+| Cinéclub | Cinéma | https://feuille2cedric.github.io/cineclub/ |
+| Travelling | Cinéma | https://feuille2cedric.github.io/cine-lyon/ |
+| Antifitna | Jeu | https://feuille2cedric.github.io/antifitna/ |
 | Absolut Director | Cinéma | https://feuille2cedric.github.io/absolutDirector/ |
 | Club 33 | Musique | https://feuille2cedric.github.io/club-33/ |
 | Dragon Quiz | Jeu | https://feuille2cedric.github.io/dragon-ball/ |
