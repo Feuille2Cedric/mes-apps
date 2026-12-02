@@ -201,7 +201,7 @@ function card(app, index, manual = false) {
   app = {...app, url: safeUrl(app.url) ? app.url : '#', github: safeUrl(app.github) ? app.github : '', accent: /^#[0-9a-f]{6}$/i.test(app.accent) ? app.accent : '#3056d3'};
   app = Object.fromEntries(Object.entries(app).map(([key,value]) => [key, escapeHTML(value)]));
   return `
-    <article class="app-card" style="--accent:${app.accent}">
+    <article class="app-card" style="--accent:${app.accent};--i:${Number(index) || 0}">
       <div class="card-top">
         <span class="app-icon">${app.short || initials(app.name)}</span>
         <span class="pill">${app.category}</span>
@@ -249,9 +249,9 @@ function render() {
   const manual = manualApps.filter(filterOnline);
   const local = localProjects.filter(filterLocal);
   onlineCount.textContent = onlineApps.length + manualApps.length;
-  onlineGrid.innerHTML = online.map((app,index)=>card(app,index)).join('') || '<p class="empty">Aucune app en ligne ne correspond a la recherche.</p>';
-  manualGrid.innerHTML = manual.map((app, index) => card(app, index, true)).join('') || '<p class="empty">Aucune app ajoutee a la main.</p>';
-  localGrid.innerHTML = local.map(localRow).join('') || '<p class="empty">Aucun projet local ne correspond a la recherche.</p>';
+  onlineGrid.innerHTML = online.map((app,index)=>card(app,index)).join('') || '<p class="empty">Aucune app en ligne ne correspond à la recherche.</p>';
+  manualGrid.innerHTML = manual.map((app, index) => card(app, index, true)).join('') || '<p class="empty">Aucune app ajoutée à la main.</p>';
+  localGrid.innerHTML = local.map(localRow).join('') || '<p class="empty">Aucun projet local ne correspond à la recherche.</p>';
   document.querySelector('#online').hidden = activeFilter === 'local';
   onlineGrid.hidden = activeFilter === 'local';
   document.querySelector('#manual').hidden = activeFilter === 'local';
