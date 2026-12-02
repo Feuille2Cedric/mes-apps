@@ -1,5 +1,15 @@
 const onlineApps = [
   {
+    name: 'On graille ?',
+    short: 'OG',
+    repo: 'on-graille-lyon',
+    category: 'Sorties',
+    accent: '#bb390d',
+    url: 'https://feuille2cedric.github.io/on-graille-lyon/',
+    github: 'https://github.com/Feuille2Cedric/on-graille-lyon',
+    description: 'Tire un snack au hasard dans la Métropole de Lyon et garde tes notes et avis.'
+  },
+  {
     name: 'Mot à mot',
     short: 'MM',
     repo: 'mot-a-mot',
