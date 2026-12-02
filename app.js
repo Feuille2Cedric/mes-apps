@@ -1,5 +1,15 @@
 const onlineApps = [
   {
+    name: 'Studio Stats',
+    short: 'SS',
+    repo: 'studio-stats',
+    category: 'TikTok',
+    accent: '#6f4fd2',
+    url: 'https://feuille2cedric.github.io/studio-stats/',
+    github: 'https://github.com/Feuille2Cedric/studio-stats',
+    description: 'Suis les statistiques de Feuille2Cedric et Histoire2Cinema, par compte et par vidéo.'
+  },
+  {
     name: 'On graille ?',
     short: 'OG',
     repo: 'on-graille-lyon',

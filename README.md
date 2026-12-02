@@ -59,6 +59,7 @@ Les apps suivantes sont présentes dans le dashboard par défaut :
 | Framed | Cinéma | https://feuille2cedric.github.io/Framed/ |
 | CineQuizz | Cinéma | https://feuille2cedric.github.io/CineQuizz/ |
 | habitude | Perso | https://feuille2cedric.github.io/habitude/ |
+| Studio Stats | TikTok | https://feuille2cedric.github.io/studio-stats/ |
 
 ## Projets locaux listés
 
