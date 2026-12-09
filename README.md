@@ -44,6 +44,7 @@ Les apps suivantes sont présentes dans le dashboard par défaut :
 
 | App | Catégorie | Lien |
 | --- | --- | --- |
+| Face B | Musique | https://feuille2cedric.github.io/face-b/ |
 | On graille ? | Sorties | https://feuille2cedric.github.io/on-graille-lyon/ |
 | Mot à mot | Culture | https://feuille2cedric.github.io/mot-a-mot/ |
 | Tsugi | Lecture | https://feuille2cedric.github.io/manga-tracker/ |

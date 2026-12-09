@@ -1,5 +1,15 @@
 const onlineApps = [
   {
+    name: 'Face B',
+    short: 'FB',
+    repo: 'face-b',
+    category: 'Musique',
+    accent: '#648255',
+    url: 'https://feuille2cedric.github.io/face-b/',
+    github: 'https://github.com/Feuille2Cedric/face-b',
+    description: 'Une liste partagée d’albums à écouter, avec recherche et tirage au sort.'
+  },
+  {
     name: 'Studio Stats',
     short: 'SS',
     repo: 'studio-stats',
