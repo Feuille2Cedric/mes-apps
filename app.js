@@ -1,5 +1,15 @@
 const onlineApps = [
   {
+    name: 'Fil rouge',
+    short: 'FR',
+    repo: 'fil-rouge',
+    category: 'Veille',
+    accent: '#e23d32',
+    url: 'https://feuille2cedric.github.io/fil-rouge/',
+    github: 'https://github.com/Feuille2Cedric/fil-rouge',
+    description: 'Suis l’actualité politique et relie tes notes, articles, citations et images sur une carte.'
+  },
+  {
     name: 'Face B',
     short: 'FB',
     repo: 'face-b',
