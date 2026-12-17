@@ -1,5 +1,15 @@
 const onlineApps = [
   {
+    name: 'Pointage',
+    short: 'PT',
+    repo: 'pointage',
+    category: 'Perso',
+    accent: '#2b563e',
+    url: 'https://feuille2cedric.github.io/pointage/',
+    github: 'https://github.com/Feuille2Cedric/pointage',
+    description: 'Crée des compteurs nommés, corrige les comptages passés et suis tes statistiques par mois ou par an.'
+  },
+  {
     name: 'Fil rouge',
     short: 'FR',
     repo: 'fil-rouge',

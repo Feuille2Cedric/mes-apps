@@ -44,6 +44,7 @@ Les apps suivantes sont présentes dans le dashboard par défaut :
 
 | App | Catégorie | Lien |
 | --- | --- | --- |
+| Pointage | Perso | https://feuille2cedric.github.io/pointage/ |
 | Fil rouge | Veille | https://feuille2cedric.github.io/fil-rouge/ |
 | Face B | Musique | https://feuille2cedric.github.io/face-b/ |
 | On graille ? | Sorties | https://feuille2cedric.github.io/on-graille-lyon/ |
