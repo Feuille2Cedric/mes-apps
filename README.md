@@ -44,7 +44,7 @@ Les apps suivantes sont présentes dans le dashboard par défaut :
 
 | App | Catégorie | Lien |
 | --- | --- | --- |
-| Lourd et sec | Sport | https://feuille2cedric.github.io/lourd-et-sec/ |
+| Fonte | Sport | https://feuille2cedric.github.io/fonte/ |
 | Pointage | Perso | https://feuille2cedric.github.io/pointage/ |
 | Fil rouge | Veille | https://feuille2cedric.github.io/fil-rouge/ |
 | Face B | Musique | https://feuille2cedric.github.io/face-b/ |
