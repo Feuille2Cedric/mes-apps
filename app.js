@@ -1,5 +1,15 @@
 const onlineApps = [
   {
+    name: 'Lourd et sec',
+    short: 'LS',
+    repo: 'lourd-et-sec',
+    category: 'Sport',
+    accent: '#c3161c',
+    url: 'https://feuille2cedric.github.io/lourd-et-sec/',
+    github: 'https://github.com/Feuille2Cedric/lourd-et-sec',
+    description: 'Suis tes séances de musculation axées force, tes charges, ton poids et ton tour de taille, même hors ligne.'
+  },
+  {
     name: 'Pointage',
     short: 'PT',
     repo: 'pointage',
