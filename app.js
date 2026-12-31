@@ -4,7 +4,7 @@ const onlineApps = [
     short: 'FO',
     repo: 'fonte',
     category: 'Sport',
-    accent: '#ff5a1f',
+    accent: '#2f7080',
     url: 'https://feuille2cedric.github.io/fonte/',
     github: 'https://github.com/Feuille2Cedric/fonte',
     description: 'Suis tes séances de musculation axées force, tes charges, ton poids et ton tour de taille, même hors ligne.'
